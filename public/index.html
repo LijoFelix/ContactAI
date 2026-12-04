@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactAI - Smart AI Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                <div>
+                    <h1>ContactAI</h1>
+                    <p>Your intelligent AI companion</p>
+                </div>
+            </div>
+            <div class="online">
+                <span class="dot"></span> Online
+            </div>
+        </header>
+
+        <main class="chat-container" id="chat">
+            <div class="welcome">
+                <div class="welcome-icon">✦</div>
+                <h2>Hello! I'm ContactAI</h2>
+                <p>I'm here to help you learn, code and explore new ideas.</p>
+                <div class="suggestions">
+                    <button type="button" onclick="sendSuggestion('Teach me Java programming')">Learn Java</button>
+                    <button type="button" onclick="sendSuggestion('Explain artificial intelligence')">Explore AI</button>
+                    <button type="button" onclick="sendSuggestion('Give me a coding challenge')">Coding Challenge</button>
+                </div>
+            </div>
+        </main>
+
+        <div class="status" id="status"></div>
+
+        <form class="input-area" id="chat-form">
+            <input
+                type="text"
+                id="message"
+                placeholder="Message ContactAI..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="send">➤</button>
+        </form>
+
+        <footer>
+            Powered by Google Gemini AI · ContactAI
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
