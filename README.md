@@ -1,6 +1,6 @@
 # ✦ ContactAI – AI-Powered Chatbot
 
-A modern, intelligent AI chatbot built with **Node.js, Express.js, JavaScript, and Google Gemini AI**. ContactAI provides helpful responses, remembers conversation context, and offers an interactive chat experience.
+A modern, intelligent AI chatbot built with **Node.js, Express.js, JavaScript, and the Google Gemini API**. ContactAI remembers conversation context across turns and delivers fast, helpful responses through a sleek, interactive interface.
 
 ## 🌐 Live Demo
 
@@ -8,74 +8,67 @@ A modern, intelligent AI chatbot built with **Node.js, Express.js, JavaScript, a
 
 ## 📸 Project Preview
 
-A responsive chatbot interface featuring a modern violet-and-black theme.
+A responsive chatbot interface featuring a modern **violet-and-black** theme, optimized for both desktop and mobile screens.
 
 ## ✨ Features
 
-- AI-powered conversations using Google Gemini.
-- Multi-turn conversation memory.
-- Unique conversation IDs.
-- Context management with a maximum of 10 turns per interaction.
-- Custom AI system prompt and personality.
-- API error handling and request timeout protection.
-- Responsive interface for desktop and mobile.
-- Secure API key management using environment variables.
+- **Google Gemini Integration** — Generates intelligent, context-aware responses.
+- **Multi-Turn Conversation Memory** — Tracks context seamlessly across messages.
+- **Unique Conversation IDs** — Keeps each chat session isolated.
+- **Smart Context Window** — Limits retained context to a maximum of 10 turns per interaction.
+- **Custom System Prompt** — Tailored AI personality and instructions.
+- **Resilient Backend** — Built-in API error handling and request timeout protection.
+- **Responsive UI** — Clean layout across desktop and mobile devices.
+- **Secure Key Management** — API keys loaded strictly through environment variables.
 
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
-|---|---|
-| HTML5 | Frontend structure |
-| CSS3 | Styling and responsive design |
-| JavaScript | Frontend interactions |
-| Node.js | Backend runtime |
-| Express.js | API and server |
-| Google Gemini API | AI responses |
-| dotenv | Environment configuration |
-| Git & GitHub | Version control |
-| Render | Cloud deployment |
+| --- | --- |
+| **HTML5** | Frontend structure |
+| **CSS3** | Styling and responsive layout |
+| **JavaScript** | Client-side interactions |
+| **Node.js** | Backend runtime |
+| **Express.js** | REST API and static file server |
+| **Google Gemini API** | AI response generation |
+| **dotenv** | Environment variable management |
+| **Git & GitHub** | Version control |
+| **Render** | Cloud hosting and deployment |
 
 ## 📂 Project Structure
 
 ```text
 ContactAI/
-│
 ├── public/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
-│
 ├── server.js
-├── .env
-├── .env.example
+├── .env              # Local secrets (gitignored)
+├── .env.example      # Placeholder environment template
 ├── .gitignore
 ├── package.json
 └── package-lock.json
 ```
 
-## ⚙️ Installation and Setup
+## ⚙️ Local Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/LijoFelix/ContactAI.git
-```
-
-### 2. Navigate to the project
-
-```bash
+git clone [https://github.com/LijoFelix/ContactAI.git](https://github.com/LijoFelix/ContactAI.git)
 cd ContactAI
 ```
 
-### 3. Install dependencies
+### 2. Install dependencies
 
 ```bash
 npm install
 ```
 
-### 4. Configure environment variables
+### 3. Configure environment variables
 
-Create a `.env` file in the project root:
+Create a `.env` file in the project root (or copy `.env.example`):
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
@@ -84,39 +77,39 @@ PORT=3000
 
 Get your API key from [Google AI Studio](https://aistudio.google.com/apikey).
 
-Never upload your actual `.env` file or API key to GitHub.
+> **Note:** Never commit your actual `.env` file or share your API key publicly.
 
-### 5. Start the application
+### 4. Start the server
 
 ```bash
 npm start
 ```
 
-### 6. Open in your browser
+### 5. Open in your browser
 
 ```text
 http://localhost:3000
 ```
 
-## 🧠 Conversation Memory
+## 🧠 How Conversation Memory Works
 
-ContactAI uses conversation IDs and the Gemini Interactions API to maintain context across multiple messages.
+ContactAI tracks context across messages using **unique conversation IDs** and the **Gemini Interactions API**:
 
-The backend stores the latest interaction ID and turn count for each conversation. After 10 turns, a new interaction starts to limit the retained context.
-
-Conversation state is stored in server memory and resets when the server restarts.
+- The backend stores the latest interaction ID and turn count for each active conversation.
+- After **10 turns**, a fresh interaction starts automatically to keep the context window bounded.
+- Conversation state is held in server memory and resets whenever the server restarts.
 
 ## 🔐 Security
 
-- API keys are stored in environment variables.
-- `.env` is excluded using `.gitignore`.
+- API keys are stored exclusively in environment variables.
+- `.env` is excluded from version control via `.gitignore`.
 - `.env.example` contains placeholder values only.
 
 ## 🚀 Deployment
 
-The application is deployed using Render.
+ContactAI is deployed on **Render**.
 
-**Live URL:** https://contactai.onrender.com
+**Live URL:** [https://contactai.onrender.com](https://contactai.onrender.com)
 
 ## 👨‍💻 Developer
 
@@ -125,7 +118,3 @@ The application is deployed using Render.
 B.Tech – Information Technology
 
 GitHub: [LijoFelix](https://github.com/LijoFelix)
-
-## 📄 License
-
-This project is licensed under the MIT License.
